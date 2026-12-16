@@ -1,0 +1,11 @@
+**Challenger test v3 (replaces section A of `PREREG-addendum-2026-12-14.md` before any challenger result exists; nothing else changes).**
+- Same arms (k = 2: `challenger-blend`, `challenger-market-only`), the same GW-level mean gain d_g, and the same exact one-sided sign-flip test (full enumeration up to 20 GWs, 100,000 fixed-seed random flips above).
+- Each challenger has one-sided α = 0.025. The family-wise error over 2 challengers is ≤ 5%.
+- Looks are at the last day of February, March, April and May 2027, using all GWs with final data.
+- **Spending function:** Lan-DeMets O'Brien-Fleming, α(t) = 2 − 2Φ(z₀.₉₈₇₅ / √t), with information fraction t = (paired GWs at the look) / N, capped at 1. N = 22 (GW17-GW38). After a promotion, N = the number of GWs remaining in the season at that point.
+- **Nominal thresholds** are computed from α(t) by the standard recursive numerical integration of group-sequential designs under the normal approximation (as in R `gsDesign` or `ldbounds`). For the planned 12/15/19/22 GWs they are **p < 0.0025, 0.0059, 0.0138 and 0.0200**. If the actual counts differ, they are recomputed by the same method. Build implements it and Red Team checks it before the first look.
+- A look with fewer than 10 paired GWs is skipped and spends no α.
+- **Promotion:** T > 0 and p below the look's threshold. If both challengers qualify, the higher T wins.
+- Promotion is valid only through a hashed `champion.json` citing the result hash, and Red Team checks it before the next deadline.
+- **After a promotion:** paired data and the spending schedule restart for the remaining challengers, with N as above. These are new hypotheses against the new champion.
+- The bootstrap bound is reported, not judged. Every look is published, including "no change".
