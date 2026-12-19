@@ -1,0 +1,33 @@
+{
+ "blend": "log lambda_blend = w*log lambda_model + (1-w)*log lambda_mkt, one w for all teams",
+ "code_commit": "653debc (fpl_sim/blend_fit.py)",
+ "deadline": "2026-12-19T11:00:00Z",
+ "devig": "proportional (1/odds normalised), 1X2 and O/U 2.5 separately",
+ "fit_json_sha256": "078ae1ff315eb2bd1bb987884c9e5e430f474ddf2d005c3def1e759f09db3842",
+ "fits_reported": [
+  {
+   "n": 217,
+   "name": "spec as written: 2022-23 GW4-38, R1-usable odds",
+   "w": 0.049
+  },
+  {
+   "n": 129,
+   "name": "diagnostic: 2022-23 GW20-38 (mature model)",
+   "w": 0.567
+  },
+  {
+   "n": 88,
+   "name": "diagnostic: 2022-23 GW4-19 (model without history)",
+   "w": 0.0
+  }
+ ],
+ "gw": 16,
+ "market_solve": "least squares on P(H),P(D),P(A),P(over 2.5) under the model's Dixon-Coles rho",
+ "odds_source_live": "Football-Data fixtures.csv, average market pre-closing (AvgH/D/A, Avg>2.5/<2.5), G0 capture before the deadline",
+ "role": "blend-w",
+ "season": "2026-27",
+ "spec": "claude/lab-odds-blend-spec.md v1",
+ "utc_committed": "2026-12-14T04:40:00+00:00",
+ "w_frozen": 0.5,
+ "w_frozen_reason": "pre-registered fallback; Head ruling 13 Dec 2026 (w FROZEN at 0.5)"
+}
