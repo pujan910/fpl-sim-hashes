@@ -1,0 +1,462 @@
+{
+ "chip_table_top10": [
+  {
+   "fh": "GW18",
+   "score": 250.19,
+   "status": "Optimal",
+   "tc": "GW17",
+   "vs_no_chips": 6.73
+  },
+  {
+   "fh": "GW17",
+   "score": 249.97,
+   "status": "Optimal",
+   "tc": "GW19",
+   "vs_no_chips": 6.51
+  },
+  {
+   "fh": "GW18",
+   "score": 249.72,
+   "status": "Optimal",
+   "tc": "GW19",
+   "vs_no_chips": 6.26
+  },
+  {
+   "fh": "GW17",
+   "score": 249.68,
+   "status": "Optimal",
+   "tc": "GW18",
+   "vs_no_chips": 6.22
+  },
+  {
+   "fh": "keep",
+   "score": 248.47,
+   "status": "Optimal",
+   "tc": "GW17",
+   "vs_no_chips": 5.01
+  },
+  {
+   "fh": "GW19",
+   "score": 248.39,
+   "status": "Optimal",
+   "tc": "GW17",
+   "vs_no_chips": 4.93
+  },
+  {
+   "fh": "keep",
+   "score": 247.99,
+   "status": "Optimal",
+   "tc": "GW19",
+   "vs_no_chips": 4.53
+  },
+  {
+   "fh": "keep",
+   "score": 247.7,
+   "status": "Optimal",
+   "tc": "GW18",
+   "vs_no_chips": 4.24
+  },
+  {
+   "fh": "GW19",
+   "score": 247.63,
+   "status": "Optimal",
+   "tc": "GW18",
+   "vs_no_chips": 4.17
+  },
+  {
+   "fh": "GW17",
+   "score": 245.44,
+   "status": "Optimal",
+   "tc": "keep",
+   "vs_no_chips": 1.98
+  }
+ ],
+ "code": {
+  "commit": "b94845c9add02eabf7a5e403dde4b9b7bf662bbf",
+  "dirty": false,
+  "on_remote": true
+ },
+ "deadline": "2026-12-26T11:00:00Z",
+ "expected_points": {
+  "gw": 57.51,
+  "horizon_discounted": 234.11
+ },
+ "final": true,
+ "gw": 17,
+ "inputs_sha256": {
+  "bootstrap.json": "0739577819303d5ca498bec4baf3863ce3b795f21021fc54eb13055dbedec324",
+  "fixtures.json": "4b27b82213a0804f2424391124bfa9dcb5abd71f2dd0b9cc041c1f33ee350424",
+  "histories.json": "9f9487dfc563a1f6d25ace4e4d3d63c951031a972c57cbc3e46d040752dca103"
+ },
+ "inputs_snapshot": "2026-12-26T004146Z",
+ "legality_errors": [],
+ "notes": [],
+ "picks": {
+  "bank_after": 0.6,
+  "bench_order": [
+   529,
+   15,
+   534,
+   127
+  ],
+  "captain": 411,
+  "chip": "tc",
+  "hits": 0,
+  "names": {
+   "1": "Raya",
+   "124": "Gro\u00df",
+   "127": "Gomez",
+   "15": "\u00d8degaard",
+   "249": "Barry",
+   "334": "Muharemovi\u0107",
+   "346": "Calvert-Lewin",
+   "362": "Jacquet",
+   "366": "Wirtz",
+   "4": "Gabriel",
+   "411": "Haaland",
+   "453": "Barnes",
+   "529": "Roefs",
+   "534": "Hume",
+   "566": "Silva"
+  },
+  "transfers_in": [
+   4,
+   249,
+   534
+  ],
+  "transfers_out": [
+   60,
+   223,
+   504
+  ],
+  "vice": 4,
+  "xi": [
+   1,
+   4,
+   124,
+   249,
+   334,
+   346,
+   362,
+   366,
+   411,
+   453,
+   566
+  ]
+ },
+ "pins": {
+  "dir": "inputs-entry/2026-27/gw17",
+  "history": {
+   "files_sha256": {
+    "2022-23/fixtures.csv": "e783060da73700d4ec6fd12acec4568524eac8bb3ba3ccd8ce68a374dadba8f8",
+    "2022-23/gws/merged_gw.csv": "b78a6d0456141f9033c32fc4122931baae780ac4a4938683451b1fce7a4fdd15",
+    "2022-23/players_raw.csv": "a874c12817bbf4d454e60a5765629742b528d4ad0c2f39f56e4fc89640605f7f",
+    "2022-23/teams.csv": "be6a1fe120a61f9c441a0751ca177c933bcbf234c1d28d49b3cd8827ca18066b",
+    "2023-24/fixtures.csv": "d8521bdbb80edb5141bc17df71bf6026275f2e56fd6a6dc6041b3ae23a39ce6a",
+    "2023-24/gws/merged_gw.csv": "e9c09c8856f1c86b4f920f46ddd5033af83409439dfda53be925df2a3e7c8a9e",
+    "2023-24/players_raw.csv": "43d8cf5efb3d901f2499558c40b392b7f0ee22afe28030f36266ad29024c63d9",
+    "2023-24/teams.csv": "7795f091ccea17fda0752cb07b935e1515b09a9d3f924147997cbf28139edd49",
+    "2024-25/fixtures.csv": "ce696e187569ca7c45da2562811d3c38f525b58e65575531be37bebd0769ee28",
+    "2024-25/gws/merged_gw.csv": "5bbbcba6353b4c72ad273adcc8e3aa451946a826564679788f45b1cb3325b84e",
+    "2024-25/players_raw.csv": "75686051b265cbe7755ac71213ecaad21b26ee1cc46a8bafbba19c39ce894b05",
+    "2024-25/teams.csv": "d10a6db8feca6db9e44a3ba50b15168396667ea387fee9235d6b211c7f598c3b",
+    "2025-26/fixtures.csv": "2d7e3950d346df14ca486cb09e9b9ba406d37d943775244eed06cdc021ffb3a9",
+    "2025-26/gws/merged_gw.csv": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+    "2025-26/players_raw.csv": "412ce0172016f8f98f25177dc6de9f3cd2a8ec7a6135f9aa638d7fdee784d67b",
+    "2025-26/teams.csv": "b29df099cb0ad25413e284e53116099b0e0496874f99743dbc0870d8241b46c5",
+    "2026-27/fixtures.csv": "984f2342b9c04b76fb554119cc4594d04a9342e2b726df37b1ac5abd73719d3d",
+    "2026-27/gws/merged_gw.csv": "93c644f1947ef397915077b06fda4e260d1f92336b41ae7a36c839eb75d6fd09",
+    "2026-27/players_raw.csv": "4291ed826307666834c5f5addead8c0f92ea4fae7f9209461c0c56390fac2ba4",
+    "2026-27/teams.csv": "894f19188d6c5614218ba7d00a4c80023fc20769180db77840d27f2baccb69c4"
+   },
+   "repo": "vaastav/Fantasy-Premier-League",
+   "seasons": {
+    "2022-23": "7ca01d3821a68ced454cd1f2195be40ed697629b",
+    "2023-24": "7ca01d3821a68ced454cd1f2195be40ed697629b",
+    "2024-25": "7ca01d3821a68ced454cd1f2195be40ed697629b",
+    "2025-26": "7ca01d3821a68ced454cd1f2195be40ed697629b",
+    "2026-27": "7ca01d3821a68ced454cd1f2195be40ed697629b"
+   }
+  },
+  "minutes_meta.json_sha256": "256910ddd862f1d2e4f5a30c4be4cafaa111411aa2ac45b0b7177b8aacef800d",
+  "minutes_model.txt_sha256": "d50d11d01a819dded534de0f472bf0c3428c96925c6b9f3766a2a5a8bac0dc4f",
+  "replay": "not replayable: the real squad, bank and chips are read live from FPL (model inputs are pinned; the entry state is not)"
+ },
+ "plan": [
+  {
+   "bank_after": 0.6,
+   "bench_order": [
+    "Roefs",
+    "\u00d8degaard",
+    "Hume",
+    "Gomez"
+   ],
+   "captain": "Haaland",
+   "chip": "tc",
+   "ft_before": 3,
+   "gw": 17,
+   "hits": 0,
+   "transfers_in": [
+    "Gabriel",
+    "Hume",
+    "Barry"
+   ],
+   "transfers_out": [
+    "Hill",
+    "Vuskovic",
+    "Mateta"
+   ],
+   "vice": "Gabriel",
+   "xi": [
+    "Raya",
+    "Gabriel",
+    "Gro\u00df",
+    "Barry",
+    "Muharemovi\u0107",
+    "Calvert-Lewin",
+    "Jacquet",
+    "Wirtz",
+    "Haaland",
+    "Barnes",
+    "Silva"
+   ],
+   "xpts": 57.51
+  },
+  {
+   "bank_after": 0.6,
+   "bench_order": [
+    "Tzolakis",
+    "Elvedi",
+    "Thomas-Asante",
+    "Barry"
+   ],
+   "captain": "B.Fernandes",
+   "chip": "fh",
+   "ft_before": 1,
+   "gw": 18,
+   "hits": 0,
+   "transfers_in": [],
+   "transfers_out": [],
+   "vice": "Palmer",
+   "xi": [
+    "Gabriel",
+    "Rogers",
+    "Palmer",
+    "Muharemovi\u0107",
+    "Calvert-Lewin",
+    "Wirtz",
+    "Donnarumma",
+    "B.Fernandes",
+    "Thiaw",
+    "Hall",
+    "Barnes"
+   ],
+   "xpts": 54.26
+  },
+  {
+   "bank_after": 0.6,
+   "bench_order": [
+    "Roefs",
+    "Gomez",
+    "Barnes",
+    "Barry"
+   ],
+   "captain": "Gabriel",
+   "chip": null,
+   "ft_before": 1,
+   "gw": 19,
+   "hits": 0,
+   "transfers_in": [],
+   "transfers_out": [],
+   "vice": "Haaland",
+   "xi": [
+    "Raya",
+    "Gabriel",
+    "\u00d8degaard",
+    "Gro\u00df",
+    "Muharemovi\u0107",
+    "Calvert-Lewin",
+    "Jacquet",
+    "Wirtz",
+    "Haaland",
+    "Hume",
+    "Silva"
+   ],
+   "xpts": 61.76
+  },
+  {
+   "bank_after": 0.6,
+   "bench_order": [
+    "Roefs",
+    "\u00d8degaard",
+    "Silva",
+    "Hume"
+   ],
+   "captain": "Gabriel",
+   "chip": null,
+   "ft_before": 2,
+   "gw": 20,
+   "hits": 0,
+   "transfers_in": [],
+   "transfers_out": [],
+   "vice": "Haaland",
+   "xi": [
+    "Raya",
+    "Gabriel",
+    "Gro\u00df",
+    "Gomez",
+    "Barry",
+    "Muharemovi\u0107",
+    "Calvert-Lewin",
+    "Jacquet",
+    "Wirtz",
+    "Haaland",
+    "Barnes"
+   ],
+   "xpts": 52.19
+  },
+  {
+   "bank_after": 0.6,
+   "bench_order": [
+    "Roefs",
+    "\u00d8degaard",
+    "Gomez",
+    "Hume"
+   ],
+   "captain": "Haaland",
+   "chip": null,
+   "ft_before": 3,
+   "gw": 21,
+   "hits": 0,
+   "transfers_in": [],
+   "transfers_out": [],
+   "vice": "Silva",
+   "xi": [
+    "Raya",
+    "Gabriel",
+    "Gro\u00df",
+    "Barry",
+    "Muharemovi\u0107",
+    "Calvert-Lewin",
+    "Jacquet",
+    "Wirtz",
+    "Haaland",
+    "Barnes",
+    "Silva"
+   ],
+   "xpts": 57.57
+  },
+  {
+   "bank_after": 0.6,
+   "bench_order": [
+    "Raya",
+    "Gomez",
+    "Jacquet",
+    "Barnes"
+   ],
+   "captain": "Haaland",
+   "chip": null,
+   "ft_before": 4,
+   "gw": 22,
+   "hits": 0,
+   "transfers_in": [],
+   "transfers_out": [],
+   "vice": "Gabriel",
+   "xi": [
+    "Gabriel",
+    "\u00d8degaard",
+    "Gro\u00df",
+    "Barry",
+    "Muharemovi\u0107",
+    "Calvert-Lewin",
+    "Wirtz",
+    "Haaland",
+    "Roefs",
+    "Hume",
+    "Silva"
+   ],
+   "xpts": 53.53
+  }
+ ],
+ "replay_blocker": "entry state read live from FPL (not pinned)",
+ "replayable": false,
+ "role": "entry",
+ "season": "2026-27",
+ "solver": {
+  "chip_decision": "play TC in GW17, FH in GW18",
+  "failed_schedules": [],
+  "mip_gap": 0.0009915236033284757,
+  "status": "Optimal"
+ },
+ "state_before": {
+  "bank": 1.1,
+  "chips": [
+   "fh",
+   "tc"
+  ],
+  "ft": 3,
+  "names": {
+   "1": "Raya",
+   "124": "Gro\u00df",
+   "127": "Gomez",
+   "15": "\u00d8degaard",
+   "223": "Mateta",
+   "334": "Muharemovi\u0107",
+   "346": "Calvert-Lewin",
+   "362": "Jacquet",
+   "366": "Wirtz",
+   "411": "Haaland",
+   "453": "Barnes",
+   "504": "Vuskovic",
+   "529": "Roefs",
+   "566": "Silva",
+   "60": "Hill"
+  },
+  "sell": {
+   "1": 6.1,
+   "124": 6.3,
+   "127": 5.1,
+   "15": 6.7,
+   "223": 6.4,
+   "334": 5.4,
+   "346": 6.3,
+   "362": 5.2,
+   "366": 8.1,
+   "411": 15.8,
+   "453": 6.4,
+   "504": 5.3,
+   "529": 4.8,
+   "566": 5.2,
+   "60": 5.9
+  },
+  "squad": [
+   529,
+   60,
+   362,
+   504,
+   453,
+   124,
+   366,
+   15,
+   127,
+   411,
+   223,
+   1,
+   566,
+   334,
+   346
+  ]
+ },
+ "utc_committed": "2026-12-26T00:43:13+00:00",
+ "versions": {
+  "highspy": "1.16.1",
+  "lightgbm": "4.7.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "pulp": "2.9.0",
+  "python": "3.12.16",
+  "requests": "2.34.2",
+  "scikit-learn": "1.10.0",
+  "scipy": "1.18.1"
+ }
+}

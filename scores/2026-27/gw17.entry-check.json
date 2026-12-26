@@ -1,0 +1,34 @@
+{
+ "all_match": true,
+ "checked_utc": "2026-12-26T11:41:39+00:00",
+ "entry_file_sha256": "5e573a15ec74645a0ff39368164a643b7d178c6e6cf87de75e48405038b152f4",
+ "fields": {
+  "bench_order": {
+   "result": "match"
+  },
+  "captain": {
+   "result": "match"
+  },
+  "chip": {
+   "result": "match"
+  },
+  "hits": {
+   "result": "match"
+  },
+  "transfers_in": {
+   "result": "match"
+  },
+  "transfers_out": {
+   "result": "match"
+  },
+  "vice": {
+   "result": "match"
+  },
+  "xi": {
+   "result": "match"
+  }
+ },
+ "gw": 17,
+ "role": "entry-check",
+ "season": "2026-27"
+}
