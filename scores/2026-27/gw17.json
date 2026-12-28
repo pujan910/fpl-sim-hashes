@@ -1,0 +1,491 @@
+{
+ "actuals_sha256": "b0a6e6e3f86035b5b2ebfe70bbe36ece3a7aef718ac972dbcbbc86d351ac4c99",
+ "anchoring": {
+  "benchmark-ep_next": "anchored",
+  "challenger-blend": "anchored",
+  "challenger-market-only": "anchored",
+  "champion": "anchored"
+ },
+ "arms": {
+  "benchmark-ep_next": {
+   "components": {
+    "assists": {
+     "mean_actual": 0.07871720116618076,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.23615160349854228
+    },
+    "bonus": {
+     "mean_actual": 0.09183673469387756,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.21137026239067055
+    },
+    "cards_og": {
+     "mean_actual": -0.061224489795918366,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.0641399416909621
+    },
+    "clean_sheets": {
+     "mean_actual": 0.26384839650145775,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.8935860058309038
+    },
+    "dc": {
+     "mean_actual": 0.10495626822157435,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.2099125364431487
+    },
+    "goals": {
+     "mean_actual": 0.1457725947521866,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.9183673469387755
+    },
+    "goals_conceded": {
+     "mean_actual": -0.052478134110787174,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.06705539358600583
+    },
+    "minutes": {
+     "mean_actual": 0.749271137026239,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 1.3556851311953353
+    },
+    "pens_missed": {
+     "mean_actual": 0.0,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.0
+    },
+    "pens_saved": {
+     "mean_actual": 0.0,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.0
+    },
+    "saves": {
+     "mean_actual": 0.021865889212827987,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.027696793002915453
+    }
+   },
+   "gain_vs_ep_next": 0.0,
+   "mse_total": 4.648367346938775,
+   "spearman": 0.7670384374755033,
+   "spearman_minus_ep_next": 0.0
+  },
+  "challenger-blend": {
+   "components": {
+    "assists": {
+     "mean_actual": 0.07871720116618076,
+     "mean_pred": 0.1117798833819242,
+     "modelled": true,
+     "mse": 0.21373034839650143
+    },
+    "bonus": {
+     "mean_actual": 0.09183673469387756,
+     "mean_pred": 0.09209227405247815,
+     "modelled": true,
+     "mse": 0.17688042575801752
+    },
+    "cards_og": {
+     "mean_actual": -0.061224489795918366,
+     "mean_pred": -0.056571865889212834,
+     "modelled": true,
+     "mse": 0.05576411718658893
+    },
+    "clean_sheets": {
+     "mean_actual": 0.26384839650145775,
+     "mean_pred": 0.1673049562682216,
+     "modelled": true,
+     "mse": 0.6545327387755103
+    },
+    "dc": {
+     "mean_actual": 0.10495626822157435,
+     "mean_pred": 0.10196661807580175,
+     "modelled": true,
+     "mse": 0.16713216053935862
+    },
+    "goals": {
+     "mean_actual": 0.1457725947521866,
+     "mean_pred": 0.20076822157434399,
+     "modelled": true,
+     "mse": 0.849167980787172
+    },
+    "goals_conceded": {
+     "mean_actual": -0.052478134110787174,
+     "mean_pred": -0.06724139941690963,
+     "modelled": true,
+     "mse": 0.049529321224489796
+    },
+    "minutes": {
+     "mean_actual": 0.749271137026239,
+     "mean_pred": 0.6842440233236152,
+     "modelled": true,
+     "mse": 0.23194834915451892
+    },
+    "pens_missed": {
+     "mean_actual": 0.0,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.0
+    },
+    "pens_saved": {
+     "mean_actual": 0.0,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.0
+    },
+    "saves": {
+     "mean_actual": 0.021865889212827987,
+     "mean_pred": 0.0161533527696793,
+     "modelled": true,
+     "mse": 0.010988521253644313
+    }
+   },
+   "gain_vs_ep_next": 0.8523618014139942,
+   "mse_total": 3.796005545524781,
+   "spearman": 0.7642714172308358,
+   "spearman_minus_ep_next": -0.002767020244667462
+  },
+  "challenger-market-only": {
+   "components": {
+    "assists": {
+     "mean_actual": 0.07871720116618076,
+     "mean_pred": 0.11318658892128278,
+     "modelled": true,
+     "mse": 0.21357098250728862
+    },
+    "bonus": {
+     "mean_actual": 0.09183673469387756,
+     "mean_pred": 0.09213658892128279,
+     "modelled": true,
+     "mse": 0.1755778332507289
+    },
+    "cards_og": {
+     "mean_actual": -0.061224489795918366,
+     "mean_pred": -0.05657638483965014,
+     "modelled": true,
+     "mse": 0.05580081145772595
+    },
+    "clean_sheets": {
+     "mean_actual": 0.26384839650145775,
+     "mean_pred": 0.16882696793002913,
+     "modelled": true,
+     "mse": 0.6461284067784256
+    },
+    "dc": {
+     "mean_actual": 0.10495626822157435,
+     "mean_pred": 0.10198250728862975,
+     "modelled": true,
+     "mse": 0.16736118641399417
+    },
+    "goals": {
+     "mean_actual": 0.1457725947521866,
+     "mean_pred": 0.2032600583090379,
+     "modelled": true,
+     "mse": 0.8412561177259473
+    },
+    "goals_conceded": {
+     "mean_actual": -0.052478134110787174,
+     "mean_pred": -0.0684332361516035,
+     "modelled": true,
+     "mse": 0.04989262641399417
+    },
+    "minutes": {
+     "mean_actual": 0.749271137026239,
+     "mean_pred": 0.6840462099125364,
+     "modelled": true,
+     "mse": 0.2320236761953353
+    },
+    "pens_missed": {
+     "mean_actual": 0.0,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.0
+    },
+    "pens_saved": {
+     "mean_actual": 0.0,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.0
+    },
+    "saves": {
+     "mean_actual": 0.021865889212827987,
+     "mean_pred": 0.01618935860058309,
+     "modelled": true,
+     "mse": 0.010937322609329447
+    }
+   },
+   "gain_vs_ep_next": 0.8640978757871721,
+   "mse_total": 3.784269471151603,
+   "spearman": 0.7639838138842943,
+   "spearman_minus_ep_next": -0.0030546235912090047
+  },
+  "champion": {
+   "components": {
+    "assists": {
+     "mean_actual": 0.07871720116618076,
+     "mean_pred": 0.11038046647230321,
+     "modelled": true,
+     "mse": 0.21490977696793004
+    },
+    "bonus": {
+     "mean_actual": 0.09183673469387756,
+     "mean_pred": 0.09215087463556851,
+     "modelled": true,
+     "mse": 0.1773282108017493
+    },
+    "cards_og": {
+     "mean_actual": -0.061224489795918366,
+     "mean_pred": -0.05658454810495627,
+     "modelled": true,
+     "mse": 0.05572875227405248
+    },
+    "clean_sheets": {
+     "mean_actual": 0.26384839650145775,
+     "mean_pred": 0.16778848396501458,
+     "modelled": true,
+     "mse": 0.655317827186589
+    },
+    "dc": {
+     "mean_actual": 0.10495626822157435,
+     "mean_pred": 0.10174300291545191,
+     "modelled": true,
+     "mse": 0.16716937692419825
+    },
+    "goals": {
+     "mean_actual": 0.1457725947521866,
+     "mean_pred": 0.19849650145772593,
+     "modelled": true,
+     "mse": 0.8408275313119534
+    },
+    "goals_conceded": {
+     "mean_actual": -0.052478134110787174,
+     "mean_pred": -0.06606982507288629,
+     "modelled": true,
+     "mse": 0.04916743893586006
+    },
+    "minutes": {
+     "mean_actual": 0.749271137026239,
+     "mean_pred": 0.684049416909621,
+     "modelled": true,
+     "mse": 0.23179128126822157
+    },
+    "pens_missed": {
+     "mean_actual": 0.0,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.0
+    },
+    "pens_saved": {
+     "mean_actual": 0.0,
+     "mean_pred": 0.0,
+     "modelled": false,
+     "mse": 0.0
+    },
+    "saves": {
+     "mean_actual": 0.021865889212827987,
+     "mean_pred": 0.0160701166180758,
+     "modelled": true,
+     "mse": 0.01127921188046647
+    }
+   },
+   "gain_vs_ep_next": 0.8752893312536445,
+   "mse_total": 3.7730780156851313,
+   "spearman": 0.7655275594839037,
+   "spearman_minus_ep_next": -0.0015108779915995463
+  },
+  "ep_next (pinned bootstrap)": {
+   "mse_total": 4.648367346938775,
+   "spearman": 0.7670384374755033
+  },
+  "naive-last5": {
+   "components": {
+    "assists": {
+     "mean_actual": 0.07871720116618076,
+     "mean_pred": 0.11720116618075803,
+     "modelled": true,
+     "mse": 0.2949271137026239
+    },
+    "bonus": {
+     "mean_actual": 0.09183673469387756,
+     "mean_pred": 0.09300291545189504,
+     "modelled": true,
+     "mse": 0.2232069970845481
+    },
+    "cards_og": {
+     "mean_actual": -0.061224489795918366,
+     "mean_pred": -0.07026239067055394,
+     "modelled": true,
+     "mse": 0.06956268221574344
+    },
+    "clean_sheets": {
+     "mean_actual": 0.26384839650145775,
+     "mean_pred": 0.17638483965014579,
+     "modelled": true,
+     "mse": 0.7400583090379009
+    },
+    "dc": {
+     "mean_actual": 0.10495626822157435,
+     "mean_pred": 0.11895043731778426,
+     "modelled": true,
+     "mse": 0.21737609329446064
+    },
+    "goals": {
+     "mean_actual": 0.1457725947521866,
+     "mean_pred": 0.20291545189504376,
+     "modelled": true,
+     "mse": 1.1871720116618076
+    },
+    "goals_conceded": {
+     "mean_actual": -0.052478134110787174,
+     "mean_pred": -0.07842565597667639,
+     "modelled": true,
+     "mse": 0.07002915451895045
+    },
+    "minutes": {
+     "mean_actual": 0.749271137026239,
+     "mean_pred": 0.7469387755102043,
+     "modelled": true,
+     "mse": 0.32104956268221574
+    },
+    "pens_missed": {
+     "mean_actual": 0.0,
+     "mean_pred": -0.0005830903790087463,
+     "modelled": true,
+     "mse": 0.00023323615160349858
+    },
+    "pens_saved": {
+     "mean_actual": 0.0,
+     "mean_pred": 0.0014577259475218659,
+     "modelled": true,
+     "mse": 0.0014577259475218659
+    },
+    "saves": {
+     "mean_actual": 0.021865889212827987,
+     "mean_pred": 0.019533527696793004,
+     "modelled": true,
+     "mse": 0.014227405247813414
+    }
+   },
+   "history_rows_not_reconciled": 0,
+   "mse_total": 5.033294460641399,
+   "spearman": 0.7052969058892314
+  }
+ },
+ "ep_next_valid": true,
+ "files": {
+  "benchmark-ep_next": "7196269fac3cdd68960d168767033d8262e95a80ea87db47774825a833a8329d",
+  "challenger-blend": "ee7f95473b2aad6cc75aba7a867f72848772f75b4addca8cb28b8ef50559e2ab",
+  "challenger-market-only": "464b364a15ea4d40f1f62493429de8744b007385e269b2765736857294d5a459",
+  "champion": "d9c5ec319317b9e4a4d1538de0b2177ef59d511466651e7e0bdf00bbea7045ea"
+ },
+ "fpl_average": 60,
+ "gw": 17,
+ "missed": [],
+ "most_captained": {
+  "element": 411,
+  "points": 12
+ },
+ "population": 686,
+ "public_check": {
+  "benchmark-ep_next": {
+   "first_public": "2026-12-26T07:43:49Z",
+   "status": "on time"
+  },
+  "challenger-blend": {
+   "first_public": "2026-12-26T07:43:49Z",
+   "status": "on time"
+  },
+  "challenger-market-only": {
+   "first_public": "2026-12-26T07:43:49Z",
+   "status": "on time"
+  },
+  "champion": {
+   "first_public": "2026-12-26T07:43:49Z",
+   "status": "on time"
+  }
+ },
+ "range_coverage": {
+  "champion": {
+   "approximate": false,
+   "excluded_p_app_below_min": 388,
+   "exclusive_coverage": 0.6342281879194631,
+   "inclusive_coverage": 0.8859060402684564,
+   "mean_credit": 0.7951851002693135,
+   "no_range_in_file": 0,
+   "rule": {
+    "p_app_min": 0.5,
+    "range": [
+     0.1,
+     0.9
+    ],
+    "single_score_report": 0.95
+   },
+   "share_above": 0.12171275113085371,
+   "share_below": 0.08310214859983277,
+   "single_score_95pct_count": 0,
+   "status": "ok",
+   "valid_player_gws": 298
+  },
+  "champion-team": {
+   "actual_no_autosub": 34,
+   "inside": false,
+   "note": "reported, not judged (R3: compared without auto-subs)",
+   "p10": 35.0,
+   "p90": 81.0
+  }
+ },
+ "replayable_from_pins": {
+  "benchmark-ep_next": [
+   true,
+   null
+  ],
+  "challenger-blend": [
+   true,
+   null
+  ],
+  "challenger-market-only": [
+   true,
+   null
+  ],
+  "champion": [
+   true,
+   null
+  ]
+ },
+ "season": "2026-27",
+ "teams": {
+  "benchmark-ep_next": {
+   "armband": 453,
+   "captain_points": 2,
+   "chip": "bb",
+   "hits": 0,
+   "points": 66,
+   "shadow_start_gw": 17,
+   "window": "start GW (free Wildcard), reported separately"
+  },
+  "champion": {
+   "armband": 4,
+   "captain_points": 2,
+   "chip": "tc",
+   "hits": 0,
+   "points": 34,
+   "shadow_start_gw": 16,
+   "window": "primary"
+  }
+ },
+ "top10k": {
+  "definition": "overall league top 10k by rank after the GW, mean event_total",
+  "mean": 71.7026,
+  "n": 10000
+ }
+}
