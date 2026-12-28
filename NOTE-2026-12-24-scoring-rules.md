@@ -1,0 +1,8 @@
+**Scoring clarifications, 24 Dec 2026 (written before any GW17 result).** PREREG says a missed gameweek is scored as FPL would score it: the last XI, no transfers. This note says how the scoring code applies that rule. No published score changes: every GW16 pick was on the public list before its deadline.
+1. **On time.** A pick counts only if its hash is on the public list before the deadline. The code reads the time from the public list's git commit. A commit time is set by the machine that makes the commit, so the independent check is the OpenTimestamps proof (`.ots`). If the public list can't be read, no score is written and the run is marked as failed.
+2. **Late or missing pick.** It is scored as a missed gameweek: the XI of the last on-time file, no transfers, no chip.
+3. **After a Free Hit.** FPL returns the squad to what it was before the Free Hit. So if the gameweek after a Free Hit is missed, the last on-time XI from a gameweek without a Free Hit is used.
+4. **Challengers.** The challenger test follows `PREREG-clarification-arms-2026-12-24.md`: a late or missing file of any arm, the champion included, leaves that gameweek out of the challenger comparison, and the exclusion is listed. For the shadow team's own score, a late or missing champion file is still scored as a missed gameweek (point 2).
+5. **Top-10k average.** If FPL's top-10k scores can't be read in time, the field is blank and the reason is given. It never delays or blocks a score, and a blank is not filled in with an estimate.
+6. **Gameweeks without a pick file** are scored too, starting from the shadow team's first gameweek.
+First affected gameweek: GW17.
