@@ -1,0 +1,120 @@
+{
+ "all_match": false,
+ "checked_utc": "2026-12-29T18:41:44+00:00",
+ "entry_file_sha256": "e5cd9faec079731469177d6d6bfc42285a946ba80cba8c97aea46c6bebfc962d",
+ "fields": {
+  "bench_order": {
+   "model": [
+    572,
+    249,
+    173,
+    194
+   ],
+   "real": [
+    111,
+    175,
+    182,
+    272
+   ],
+   "result": "mismatch"
+  },
+  "captain": {
+   "result": "match"
+  },
+  "chip": {
+   "result": "match"
+  },
+  "hits": {
+   "result": "match"
+  },
+  "transfers_in": {
+   "model": [
+    40,
+    154,
+    173,
+    194,
+    277,
+    426,
+    449,
+    567,
+    572
+   ],
+   "real": [
+    40,
+    105,
+    111,
+    154,
+    175,
+    182,
+    272,
+    426,
+    449,
+    567
+   ],
+   "result": "mismatch"
+  },
+  "transfers_out": {
+   "model": [
+    1,
+    4,
+    15,
+    127,
+    362,
+    366,
+    411,
+    529,
+    534
+   ],
+   "real": [
+    1,
+    4,
+    15,
+    124,
+    127,
+    249,
+    362,
+    366,
+    529,
+    534
+   ],
+   "result": "mismatch"
+  },
+  "vice": {
+   "model": 154,
+   "real": 411,
+   "result": "mismatch"
+  },
+  "xi": {
+   "model": [
+    40,
+    124,
+    154,
+    277,
+    334,
+    346,
+    426,
+    449,
+    453,
+    566,
+    567
+   ],
+   "real": [
+    40,
+    105,
+    154,
+    334,
+    346,
+    411,
+    426,
+    449,
+    453,
+    566,
+    567
+   ],
+   "result": "mismatch"
+  }
+ },
+ "gw": 18,
+ "role": "entry-check",
+ "season": "2026-27"
+}
