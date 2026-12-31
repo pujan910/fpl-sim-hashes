@@ -1,0 +1,11 @@
+{
+ "gw": 18,
+ "gw_points_after_hits": 87,
+ "mini_league_average_after_hits": 59.6,
+ "overall_rank_change_rounded_1000": 850000,
+ "points_vs_mini_league_average": 27.4,
+ "reported_utc": "2026-12-31T13:41:37+00:00",
+ "role": "entry-report",
+ "rules": "PREREG-addendum-entry point 8: reported, not judged. Rank change = previous GW overall rank minus this GW's (+ = gained), nearest 1,000, halves away from zero. Average = mean GW points after hits over all mini-league members with a row for this GW, the entry included. Source: public FPL API after FPL marked the GW final (data_checked).",
+ "season": "2026-27"
+}
